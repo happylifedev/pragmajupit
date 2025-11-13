@@ -6,26 +6,26 @@ export const ContactSection = () => {
     {
       icon: Mail,
       label: "Gmail",
-      value: "your.email@gmail.com",
-      link: "mailto:your.email@gmail.com",
+      value: "pragmajupiter@gmail.com",
+      link: "mailto:pragmajupiter@gmail.com",
     },
     {
       icon: Github,
       label: "GitHub",
-      value: "github.com/yourusername",
-      link: "https://github.com/yourusername",
+      value: "github.com/pragmajupit",
+      link: "https://github.com/pragmajupit",
     },
     {
       icon: Send,
       label: "Telegram",
-      value: "@yourusername",
-      link: "https://t.me/yourusername",
+      value: "@pragmajupiter",
+      link: "https://t.me/@pragmajupiter",
     },
     {
       icon: Send,
       label: "Discord",
-      value: "yourusername#0000",
-      link: "#",
+      value: "pragma",
+      link: "https://discord.com/users/1348214469106270228",
     },
   ];
 

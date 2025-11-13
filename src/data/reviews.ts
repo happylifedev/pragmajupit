@@ -41,16 +41,6 @@ export const reviews: Review[] = [
     gender: "male"
   },
   {
-    id: 4,
-    name: "Emily Rodriguez",
-    role: "CEO",
-    company: "Tech Startup Co",
-    rating: 5.0,
-    comment: "Incredible full-stack developer. Built our entire platform from scratch with amazing attention to detail.",
-    avatar: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop",
-    gender: "female"
-  },
-  {
     id: 5,
     name: "James Wilson",
     role: "Tech Lead",
@@ -61,16 +51,6 @@ export const reviews: Review[] = [
     gender: "male"
   },
   {
-    id: 6,
-    name: "Lisa Anderson",
-    role: "VP Engineering",
-    company: "AI Solutions Inc",
-    rating: 5.0,
-    comment: "Top-tier machine learning engineer. Built models that exceeded our accuracy targets significantly.",
-    avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&h=150&fit=crop",
-    gender: "female"
-  },
-  {
     id: 7,
     name: "Robert Kim",
     role: "CTO",
@@ -78,26 +58,6 @@ export const reviews: Review[] = [
     rating: 4.7,
     comment: "Excellent Web3 integration. Created an immersive blockchain gaming experience with smooth gameplay.",
     avatar: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=150&h=150&fit=crop",
-    gender: "male"
-  },
-  {
-    id: 8,
-    name: "Amanda Taylor",
-    role: "Director",
-    company: "FinTech Ventures",
-    rating: 5.0,
-    comment: "Professional and skilled developer. Delivered a complex financial platform with zero bugs.",
-    avatar: "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=150&h=150&fit=crop",
-    gender: "female"
-  },
-  {
-    id: 9,
-    name: "Kevin Martinez",
-    role: "Founder",
-    company: "DAO Platform",
-    rating: 4.9,
-    comment: "Innovative blockchain solutions. Built our governance platform with excellent smart contract architecture.",
-    avatar: "https://images.unsplash.com/photo-1519345182560-3f2917c472ef?w=150&h=150&fit=crop",
     gender: "male"
   },
   {
@@ -119,16 +79,6 @@ export const reviews: Review[] = [
     comment: "Expert Ethereum developer. Implemented complex DeFi protocols with outstanding gas optimization.",
     avatar: "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?w=150&h=150&fit=crop",
     gender: "male"
-  },
-  {
-    id: 12,
-    name: "Rachel Green",
-    role: "Product Lead",
-    company: "AI Platform",
-    rating: 5.0,
-    comment: "Exceptional work on our NLP pipeline. Delivered beyond expectations with great documentation.",
-    avatar: "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=150&h=150&fit=crop",
-    gender: "female"
   },
   {
     id: 13,

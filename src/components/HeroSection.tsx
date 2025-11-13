@@ -44,7 +44,7 @@ export const HeroSection = () => {
               Specializing in Ethereum, Solana, and cutting-edge machine learning solutions.
             </p>
             
-            <div className="flex flex-wrap gap-4 justify-center lg:justify-start mb-8">
+            {/* <div className="flex flex-wrap gap-4 justify-center lg:justify-start mb-8">
               <Button size="lg" className="hover-lift">
                 <Mail className="mr-2 h-5 w-5" />
                 Get in Touch
@@ -52,11 +52,11 @@ export const HeroSection = () => {
               <Button size="lg" variant="outline" className="hover-lift">
                 View Projects
               </Button>
-            </div>
+            </div> */}
 
             <div className="flex gap-4 justify-center lg:justify-start">
               <a
-                href="https://github.com"
+                href="https://github.com/pragmajupit"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover-lift"
@@ -66,7 +66,7 @@ export const HeroSection = () => {
                 </Button>
               </a>
               <a
-                href="mailto:example@gmail.com"
+                href="mailto:pragmajupiter@gmail.com"
                 className="hover-lift"
               >
                 <Button size="icon" variant="outline" className="rounded-full">
@@ -74,23 +74,13 @@ export const HeroSection = () => {
                 </Button>
               </a>
               <a
-                href="https://t.me"
+                href="https://t.me/@pragmajupiter"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover-lift"
               >
                 <Button size="icon" variant="outline" className="rounded-full">
                   <Send className="h-5 w-5" />
-                </Button>
-              </a>
-              <a
-                href="https://linkedin.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="hover-lift"
-              >
-                <Button size="icon" variant="outline" className="rounded-full">
-                  <Linkedin className="h-5 w-5" />
                 </Button>
               </a>
             </div>
